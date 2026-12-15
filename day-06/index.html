@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 6 Forms</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Student Details</legend>
+            
+            <label for="name">Full name:</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="password">Password:</label>
+            <input 
+            type="password" 
+            id="password"
+            name="password"
+            minlength="8"
+            maxlength="64"
+            required
+            > 
+            <small>Password must be at least 8 characters long</small>
+            
+            <label for="date">Date:</label>
+            <input type="date" id="date" name="date">
+
+            <fieldset for="gender"><legend>Gender:</legend>
+                <label>male:
+                <input id="gender" type="radio" name="gender" value="male">
+                </label>
+                <label>female:
+                <input id="gender" type="radio" name="gender" value="female">
+                </label>
+            </fieldset>
+
+            <label for="tool">what is your favorite tool</label>
+            <select id="tool" name="tool">
+                <option value="" selected disabled>Select an option</option>
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>JavaScript</option>
+            </select>
+
+            <fieldset>
+                <legend>Interests:</legend>
+                <label>Frontend:
+                <input id="interests" type="checkbox" name="interests" value="frontend">
+                </label>
+                <label>Backend:
+                <input id="interests" type="checkbox" name="interests" value="backend">
+                </label>
+                <label>Fullstack:
+                <input id="interests" type="checkbox" name="interests" value="fullstack">
+
+                <label for="message">Tell us why you like these</label>
+                <input id="message" type="textarea" name="message">
+            </fieldset>
+            
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+            
+            
+        </fieldset>
+    </form>
+</body>
+</html>
