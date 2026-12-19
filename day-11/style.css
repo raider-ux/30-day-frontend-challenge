@@ -1,0 +1,14 @@
+h1 { color: blue; }          /* element: 0,0,0,1 */
+.heading { color: green; }   /* class:   0,0,1,0 */
+.heading { color: brown; }
+.heading {color: purple}  
+
+body {
+    font-family:'Courier New', Courier, monospace;
+    border: 2px dotted black;
+    margin: 0px
+}
+
+h1 {
+    border: 2px dotted black;
+}
