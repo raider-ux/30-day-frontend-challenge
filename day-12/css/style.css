@@ -1,0 +1,320 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+
+.geist-general-html-text {
+  font-family: "Geist", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+html {
+    font-family: 'Geist', 'Helvetica', sans-serif;
+
+}
+
+
+
+body {
+    margin: 0;
+    margin-top: 70px;
+    padding: 0;
+    background-color: #f4f7fb;
+
+}
+
+section {
+    margin: 20px;
+    padding: 20px;
+    background-color: white;
+}
+
+p {
+    line-height: 1.6rem
+}
+
+h1 {
+    font-weight:500;
+}
+h2 {
+    font-weight:400;
+}
+h3 {
+    font-weight:300;
+}
+h1,h2,h3 {
+    letter-spacing:-0.5px;
+}
+/* --------------------------- 
+Nav-bar
+
+*/
+.navbar {
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+
+    padding: 0 20px;
+    flex-wrap:nowrap;
+    background: rgb(5, 32, 74);
+    color: rgb(248, 248, 248);
+    position:fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+}
+
+.logo-text{
+    font-family: 'Playwrite New Zealand Guides', serif;
+    font-style:italic;
+    letter-spacing: -1.5px;
+    font-size:larger;
+    font-weight:300;
+    padding: 0;
+    margin: 0;
+}
+
+.logo-text>a{
+    text-decoration:none;
+    color: rgb(248, 248, 248)
+}
+
+.nav-links > ul , .footer-links > ul{
+    display: flex;
+
+    gap: 0px;
+    list-style:none;
+    text-decoration:none;
+    margin: 0;
+    padding: 0;
+    
+}
+
+.active-page.active-page {
+    color:black;
+    background:#93E5AB ;
+}
+
+.nav-links > ul > li > a {
+    display: flex;
+    align-items: center;
+    text-decoration:none;
+    color:White;
+    font-weight:300;
+    padding: 0px 15px;
+    height: 70px;
+
+    
+}
+
+.nav-links > ul > li > a:hover {
+    color:black;
+    background: white;
+}
+
+
+/*
+Nav-bar
+------------------------------ */
+
+.landing-page {
+    display: grid;
+    place-items:center;
+    width: 100%;
+    height: 400px;
+    font-size: 40px;
+    text-align: center;
+    color: rgb(248, 248, 248);
+    background-image: linear-gradient(rgba(5, 32, 74, 0.6)), url("../images/IMG_2512.JPG");
+    background-size: cover;
+    background-position: center;
+
+
+}
+
+.landing-page span{
+    color: #93E5AB
+}
+
+/* section:has(.landing-page) {
+    padding: 0;
+    margin: 0;
+} */
+
+.intro-image {
+    width: 300px;
+    height: 400px
+}
+
+.intro {
+    display: flex;
+    flex-direction:row;
+    gap:15px;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:flex-start;
+    
+}
+
+.intro-info > h2 {
+    font-size: 70px;
+    margin-bottom: -10px;
+
+}
+
+/* ----------- 
+About me
+*/
+.about-me{
+    max-width: 900px;
+}
+
+.about-me h2{
+    font-size:larger
+}
+
+
+
+/* ----------------
+skills */
+
+
+.skills-images {
+    display: flex;
+    flex-direction:row;
+    gap: 20px;
+    justify-content:flex-start;
+    flex-wrap:wrap;
+    /* max-width: 600px; */
+}
+
+.skills-image {
+    width: 100px;
+}
+
+
+/* footer 
+-----------------------*/
+footer {
+    padding: 50px;
+    background: rgb(5, 32, 74);
+    color: rgb(248, 248, 248);
+    font-size:smaller
+}
+
+.footer-div-1 {
+    display: flex;
+    flex-direction:row;
+    flex-wrap:wrap;
+    gap: 50px;
+
+}
+
+.footer-icon {
+    width: 20px;
+}
+
+.footer-links > ul > li > a {
+    text-decoration:none;
+    color: rgb(248, 248, 248);
+    font-weight:300;
+}
+
+.footer-links > ul > li > a:hover {
+    color:rgb(181, 181, 181)
+}
+
+ul:has(li > .link) {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.footer-div-1 {
+    border-bottom: 0.5px solid white;
+    padding-bottom: 50px;
+}
+
+footer > h3 {
+    padding-top: 30px;
+}
+
+
+
+/* Table
+
+------------------------
+*/
+
+table {
+    border-collapse:collapse;
+}
+
+tbody td{
+    border-bottom: 1px solid rgb(26, 26, 26) ;
+    padding: 20px;
+}
+
+tr:last-child td{
+    border-bottom: none;
+}
+
+.achievement li {
+    margin-bottom: 5px;
+    letter-spacing: 0.3px;
+    line-height:1.456em;
+
+}
+
+.achievement {
+    max-width: 700px;
+    padding-left: 30px;
+}
+
+.achievement h3 {
+    margin-top: 30px;
+    
+}
+
+/* ---------------
+form */
+
+form {
+    max-width: 700px;
+    padding: 30px;
+
+    border-radius: 5px;
+    background: #f4f7fb;
+}
+
+input {
+    width: 100%;
+    margin-bottom: 15px;
+    margin-top: 5px;
+    padding: 10px;
+    background:white;
+    border: none;
+}
+
+button {
+    width: 100%;
+    margin-bottom: 15px;
+    margin-top: 5px;
+    padding: 10px;
+    background:#93E5AB;
+    color:black;
+    border: none;
+    font-size: larger
+}
+
+.mail a {
+    text-decoration:none;
+    color:rgb(24, 24, 24);
+    font-weight:300;
+}
+
+.mail:hover a{
+    color:rgb(181, 181, 181)
+}
