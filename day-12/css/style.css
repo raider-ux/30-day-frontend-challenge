@@ -10,7 +10,7 @@
 
 html {
     font-family: 'Geist', 'Helvetica', sans-serif;
-
+    scroll-behavior: smooth;
 }
 
 
@@ -44,6 +44,11 @@ h3 {
 }
 h1,h2,h3 {
     letter-spacing:-0.5px;
+}
+
+a {
+    text-decoration: none;
+
 }
 /* --------------------------- 
 Nav-bar
@@ -240,6 +245,17 @@ ul:has(li > .link) {
 footer > h3 {
     padding-top: 30px;
 }
+
+.top{
+    position:fixed;
+    bottom: 20px; 
+    right: 20px;
+    background: #93E5AB;
+    padding: 8px 15px;
+    border-radius: 5px;
+    color: rgb(5, 32, 74);
+}
+
 
 
 
