@@ -59,7 +59,7 @@ Nav-bar
     justify-content:space-between;
     align-items: center;
 
-    padding: 0 20px;
+    padding: 0 0 0 20px;
     flex-wrap:nowrap;
     background: rgb(5, 32, 74);
     color: rgb(248, 248, 248);
@@ -253,7 +253,14 @@ footer > h3 {
     background: #93E5AB;
     padding: 8px 15px;
     border-radius: 5px;
+    
+}
+
+.top-link {
     color: rgb(5, 32, 74);
+}
+.top:hover {
+    background-color: #b7fccc;
 }
 
 
@@ -333,4 +340,29 @@ button {
 
 .mail:hover a{
     color:rgb(181, 181, 181)
+}
+
+/* -----------------------
+Gallery*/
+
+.gallery {
+    grid-area: bd;
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+
+}
+
+.gallery img {
+    border-radius: 5px;
+    display: grid;
+    width: 100%;
+    height: 200px;
+    object-fit:cover;
+} 
+
+.gallery img:nth-child(5) {
+    display: grid;
+    grid-column: span 2;
 }
